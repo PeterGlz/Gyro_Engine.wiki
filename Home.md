@@ -21,6 +21,7 @@ nombreVariable
 Español por bloque
 
 -NOMBRE ARCHIVOS
+
 NombreArchivo
 
 -IDIOMA DE CODIGO
