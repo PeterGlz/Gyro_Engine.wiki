@@ -9,6 +9,9 @@ NombreFuncion
 -VARIABLES INTERNAS FUNCIONES
 nombreVariable
 
+-PARAMETROS
+nombreVariable
+
 -COMENTARIOS
 Español por bloque
 
