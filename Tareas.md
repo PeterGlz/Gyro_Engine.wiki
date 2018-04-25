@@ -1,18 +1,20 @@
-Audio ///SDL (RICARDO)
+Audio ///SDL (ISRAEL(RICARDO))
 
-Carga y dibujo de PNG y JPG ///SDL (DAVID)
+HttpRquest //(PEDRO)
 
-Deltatime global//SDL - (Alexis)
-
-Primitivas (Cuadrado, lineas y circulos) (JOSE)
-
-HttpRquest //NICETOHAVE
-
-
-Sprite
+Sprite (ALEXIS y JOSE)
 
 Atlas/SpriteSHeet
 
 Raycast
 
 Tween
+
+
+DONE:
+
+Primitivas (Cuadrado, lineas y circulos) (JOSE)
+
+Carga y dibujo de PNG y JPG ///SDL (DAVID)
+
+Deltatime global//SDL - (Alexis)
