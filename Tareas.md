@@ -1,10 +1,8 @@
-Audio ///SDL (ISRAEL(RICARDO))
+HttpRquest //(PEDRO y JOSE )
 
-HttpRquest //(PEDRO)
+Atlas/SpriteSHeet (ALEXIS   )
 
-Atlas/SpriteSHeet (ALEXIS)
-
-Raycast (DAVID)
+Raycast (DAVID y ISRAEL)
 
 Tween
 
@@ -18,3 +16,5 @@ Carga y dibujo de PNG y JPG ///SDL (DAVID)
 Deltatime global//SDL - (Alexis)
 
 Sprite (ALEXIS, JOSE y DAVID)
+
+Audio (ISRAEL(RICARDO)
