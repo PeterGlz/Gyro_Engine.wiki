@@ -1,6 +1,4 @@
-HttpRquest //(PEDRO y JOSE )
-
-Atlas/SpriteSHeet (ALEXIS   )
+Atlas/SpriteSHeet (ALEXIS, PEDRO y JOSE)
 
 Raycast (DAVID y ISRAEL)
 
@@ -18,3 +16,5 @@ Deltatime global//SDL - (Alexis)
 Sprite (ALEXIS, JOSE y DAVID)
 
 Audio (ISRAEL(RICARDO)
+
+HttpRquest //(PEDRO y JOSE )
